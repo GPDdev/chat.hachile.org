@@ -15,6 +15,8 @@ const css = source('style.css')
   .replace('mobile.webp', image('mobile.webp'));
 const js = source('app.js');
 const standalone = source('index.html')
+  .replace('  <script defer src="hachi.js"></script>\n', '')
+  .replace(' frame-src https://site.hachile.org/guide/;', '')
   .replace("style-src 'self'; script-src 'self'", 'style-src ' + digest(css) + '; script-src ' + digest(js))
   .replaceAll('powder.svg', image('powder.svg'))
   .replace('<link rel="stylesheet" href="style.css">', () => '<style>' + css + '</style>')
