@@ -283,6 +283,11 @@ body.chatting { height: 100vh; height: 100dvh; min-height: 0; }
     <form id="api-form" autocomplete="off">
       <div class="row"><h2 id="config-title">配置 API</h2><button class="bare" id="cancel" type="button" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button></div>
       <p class="note">选择兼容 OpenAI Chat Completions 的服务。密钥只在本页内存中使用，刷新后需重新填写。</p>
+      <details class="note"><summary>使用条款与隐私说明</summary>
+        <p>这是 AI 模拟角色，回答可能有误，不能代表本人。请核实重要信息，勿用于冒名、骚扰或侵犯他人权益。</p>
+        <p>浏览器会把密钥用于接口鉴权，把角色设定、最近最多六轮对话及当前消息发往你选择的服务。服务商可能记录请求或按量收费。请先核对域名、计费与数据政策，不要输入敏感资料。</p>
+        <p>刷新会清空本页对话与密钥，无法撤回已发送的请求。远程数据删除请联系对应服务商。本站问题可联系 <a href="mailto:hejiale.ai@outlook.com">GPDdev</a>，请勿附密钥或私人对话。</p>
+      </details>
       <label for="provider">模型服务</label>
       <select id="provider"><option value="deepseek">DeepSeek</option><option value="openai">OpenAI</option><option value="custom">自定义兼容接口</option></select>
       <label for="endpoint">接口地址 <small>Base URL</small></label>
